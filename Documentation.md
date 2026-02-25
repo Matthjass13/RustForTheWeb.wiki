@@ -4,7 +4,7 @@ Welcome to the RustForTheWeb wiki!
 Is it too early to adopt it ?
 
 # Impact
-What is the impact of the technology on companies and users ? What are the breadths (size of segment / users), depth and speed of impact ?
+What is the impact of the technology on companies and users ? What are the breadths (size of segment / users), depth (transformation level) and speed of impact ?
 
 # Problem
 What is the problem addressed by Rust ? Is the technology feasible given the ressources, is it expensive ? What are the risks ?
