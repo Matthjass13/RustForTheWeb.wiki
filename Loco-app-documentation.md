@@ -31,5 +31,5 @@ curl -X DELETE http://localhost:5150/api/articles/{itemId}
 
 # What does it demonstrate ?
 
-Not much
+Not much for now
 
