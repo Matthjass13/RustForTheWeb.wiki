@@ -6,30 +6,22 @@ It uses SQLLite for the data management.
 
 ## Preparations
 
-* Go to the locoapp folder
-* Install loco on your side with :
-> * cargo install loco
-> * cargo install sea-orm-cli
-* Launch the command cargo loco start
+* Clone the project if not already done
+* Go to the Loco/locoapp folder and open terminal B (for backend)
+* Go to the Loco/locoapp/frontend folder and open terminal F (for frontend)
+
+* Run those commands : 
+> * cargo install loco (terminal B)
+> * cargo install sea-orm-cli (terminal B)
+> * npm install (terminal F)
+> * npm run build (terminal F)
+> * cargo loco start (terminal B) (launch the backend)
+> * npm run dev (terminal F) (launch the frontend)
 
 ## Usage
-* You can access the app with localhost:5150/api/articles
-* To use curl command, install git bash and run the commands in there
-* Here are the curl command you can use :
-
-### Add a new item
-curl -X POST -H "Content-Type: application/json" -d '{
-  "title": "anotherTitle",
-  "content": "anotherContent"
-}' localhost:5150/api/articles
-
-### Edit an item (doesn't work now)
-curl -X PUT -H "Content-Type: application/json" -d '{ "title": "Updated Title", "content": "Updated content" }' http://localhost:5150/api/articles/{itemId}
-
-### Delete an item
-curl -X DELETE http://localhost:5150/api/articles/{itemId}
+* Access the app with http://localhost:3000/
+* You can see, add, edit, delete articles.
 
 # What does it demonstrate ?
 
 Not much for now
-
