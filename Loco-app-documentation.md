@@ -1,5 +1,5 @@
 The Loco folder contains a web app created with the loco framework.  
-It is a CRUD app to manage differents posts and comments.  
+It is a CRUD app to manage differents posts.  
 It uses SQLLite for the data management. 
 
 # How to use the app
