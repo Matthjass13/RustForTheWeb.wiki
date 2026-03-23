@@ -1,4 +1,4 @@
-# #How to use the demo
+# # How to use the demo
 ## ## Preparations
 * * Clone the project
 * * Install node JS from here https://nodejs.org/fr
