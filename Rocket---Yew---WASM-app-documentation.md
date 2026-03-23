@@ -1,0 +1,18 @@
+# How to use the app
+## Preparations
+* Clone the project
+* Install Docker desktop via this link (you can change on the left side bar depending on your OS: https://docs.docker.com/desktop/setup/install/windows-install/
+* After installation of docker, just go in the root of the project and launch `docker compose up`
+* create a .env at the root of the project and put these elements (the information in db are just for demo so password and all are not critical) 
+
+`POSTGRES_USER=user1`
+
+`POSTGRES_PASSWORD=password`
+
+`POSTGRES_DB=postgres_db`
+## Usage
+* Access the app with http://localhost:8001/
+* You can fetch users list, add one, edit them and also delete
+# What does it demonstrate ?
+It's a basic CRUD app but entirely done with Rust.
+For the backend, the framework Rocket was used. For the frontend, the framework Yew + Web Assembly are used to directly execute rust code into the web browser, showing a full stack web app entirely with Rust.
