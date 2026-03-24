@@ -2,7 +2,7 @@ The Loco folder contains a web app created with the loco framework.
 It is a CRUD app to manage differents posts.  
 It uses SQLLite for the data management. 
 
-# How to use the app
+# How to use the CRUD app
 
 ## Preparations
 
@@ -22,6 +22,9 @@ It uses SQLLite for the data management.
 * Access the app with http://localhost:3000/
 * You can see, add, edit, delete articles.
 
+## Try the example of concurrency
+
+
 # What does it demonstrate ?
 
-Not much for now
+With only a few installs and command lines to generate models and controllers, it is relatively easy to build a CRUD application. We can then choose a framework to build the frontend on top of the backend.
