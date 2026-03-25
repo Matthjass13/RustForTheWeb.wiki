@@ -18,13 +18,18 @@ It uses SQLLite for the data management.
 > * cargo loco start (terminal B) (launch the backend)
 > * npm run dev (terminal F) (launch the frontend)
 
+* If you want to seed the db with some data, open a new terminal in Loco/locoapp and run :
+* cargo loco db seed
+
 ## Usage
 * Access the app with http://localhost:3000/
 * You can see, add, edit, delete articles.
 
 ## Try the example of concurrency
-
+Click on the analysis button to see how well a set of actions are performs on the articles either in sequence, or in parallel.
 
 # What does it demonstrate ?
 
 With only a few installs and command lines to generate models and controllers, it is relatively easy to build a CRUD application. We can then choose a framework to build the frontend on top of the backend.
+
+We also see that when the operation cost a lot, it is sometimes more efficient to use concurrency to do them.
