@@ -19,14 +19,14 @@ It uses SQLLite for the data management.
 > * npm run dev (terminal F) (launch the frontend)
 
 * If you want to seed the db with some data, open a new terminal in Loco/locoapp and run :
-* cargo loco db seed
+> * cargo loco db seed
 
 ## Usage
 * Access the app with http://localhost:3000/
 * You can see, add, edit, delete articles.
 
 ## Try the example of concurrency
-Click on the analysis button to see how well a set of actions are performs on the articles either in sequence, or in parallel.
+Click on the analysis button to see how well a set of actions are performed on the articles either in sequence, or in parallel.
 
 # What does it demonstrate ?
 
