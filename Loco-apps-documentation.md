@@ -1,12 +1,8 @@
-The Loco folder contains a web app created with the loco framework.  
-It is a CRUD app to manage differents posts.  
-It uses SQLLite for the data management. 
-
 # How to use the CRUD app
 
 ## Preparations
 
-* Clone the project if not already done
+* Clone this repository if not already done
 * Go to the Loco/locoapp folder and open terminal B (for backend)
 * Go to the Loco/locoapp/frontend folder and open terminal F (for frontend)
 
@@ -28,8 +24,18 @@ It uses SQLLite for the data management.
 ## Try the example of concurrency
 Click on the analysis button to see how well a set of actions are performed on the articles either in sequence, or in parallel.
 
-# What does it demonstrate ?
+
+# How to use the chat room / socket example
+
+* Go to the Loco/locosocket folder and open terminal
+* Launch the command cargo loco start
+* Access the app with http://localhost:5150/
+* Try accessing the app in multiple tabs and see what happens in one tab when you edit another one.
+* Source project : https://github.com/loco-rs/chat-rooms
+
+
+# What does it show ?
 
 With only a few installs and command lines to generate models and controllers, it is relatively easy to build a CRUD application. We can then choose a framework to build the frontend on top of the backend.
 
-We also see that when the operation cost a lot, it is sometimes more efficient to use concurrency to do them.
+We also see that when the operation cost a lot, it is more efficient to use concurrency to do them.
