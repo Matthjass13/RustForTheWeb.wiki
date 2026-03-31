@@ -21,7 +21,17 @@
 
 ## Usage
 * Access the app with http://localhost:3000/
-* You can see, add, edit, delete articles.
+* You can see, the articles
+* You can add, edit, delete articles if you are connected
+* To create an account, launch this kind of command in bash while the backend is running :
+curl -X POST http://localhost:5150/api/auth/register \
+  -H "Content-Type: application/json" \
+  -d '{
+    "name": "",
+    "email": "",
+    "password": ""
+  }'
+
 
 ## Try the example of concurrency
 Click on the analysis button to see how well a set of actions are performed on the articles either in sequence, or in parallel.
