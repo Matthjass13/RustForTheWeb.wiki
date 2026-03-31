@@ -23,7 +23,7 @@
 * Access the app with http://localhost:3000/
 * You can see, the articles
 * You can add, edit, delete articles if you are connected
-* To create an account, launch this kind of command in bash while the backend is running :
+* To create an account, launch this kind of command in bash while the backend is running (fill in the fields with what you want) :
 curl -X POST http://localhost:5150/api/auth/register \
   -H "Content-Type: application/json" \
   -d '{
