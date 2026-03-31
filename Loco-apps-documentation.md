@@ -14,8 +14,10 @@
 > * cargo loco start (terminal B) (launch the backend)
 > * npm run dev (terminal F) (launch the frontend)
 
-* If you want to seed the db with some data, open a new terminal in Loco/locoapp and run :
-> * cargo loco db seed
+* If you want to seed the db with some data : 
+> * Make sure you have no article yet
+> * Open a new terminal in Loco/locoapp
+> * Run this command : cargo loco db seed
 
 ## Usage
 * Access the app with http://localhost:3000/
