@@ -16,4 +16,4 @@
 * You can fetch users list, add one, edit them and also delete
 # What does it demonstrate ?
 It's a basic CRUD app but entirely done with Rust.
-For the backend, the framework Rocket was used. For the frontend, the framework Yew + Web Assembly are used to directly execute rust code into the web browser, showing a full stack web app entirely with Rust.
+For the backend, the framework Rocket was used. For the frontend, the framework Yew + Web Assembly are used to directly execute rust code into the web browser, showing a full stack web app entirely with Rust. Some elements of security were added like HTTP headers to avoid any scripting in the navigator or using the web app in a IFrame and also CORS Policy to only authorize calls from the frontend endpoint.
