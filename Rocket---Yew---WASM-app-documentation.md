@@ -12,6 +12,7 @@
 `POSTGRES_DB=postgres_db`
 ## Usage
 * Access the app with http://localhost:8001/
+* You can register a user with the role of admin or user and log with it. Depending on the role you may be allowed or not to do some of the actions below
 * You can fetch users list, add one, edit them and also delete
 # What does it demonstrate ?
 It's a basic CRUD app but entirely done with Rust.
