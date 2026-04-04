@@ -42,4 +42,18 @@ Hiring challenges : fewer experienced Rust developers on the job market.
 Despite these risks, Rust offers long-term benefits in reliability, performance, and security, making it particularly attractive for applications where these aspects are critical.
 
 # Comparison analysis
-How does Rust compare to Ruby, Python + Django, and Spring Boot ?
+
+## How does Rust compare to Ruby (Rails), Python (Django), and Spring Boot?
+
+| Crieria                | Rust                         | Ruby on Rails              | Django                     | Spring Boot                |
+|------------------------|------------------------------|----------------------------|----------------------------|----------------------------|
+| Performance            | <span style="color:green"> Very high </span>                   | Weak                       | Weak                       | High                       |
+| Security               | Very high                    | Good                       | Good                       | Good                       |
+| Ecosystem              | Growing                      | Very mature                | Very mature                | Very mature                |
+| Productivity           | Slow (learning curve)        | Very fast                  | Very fast                  | Average                    |
+| Ideal use-case         | Critical systems             | CRUD, prototypes           | CRUD, quick apis           | Entreprise applications    |
+| Hiring                 | Weak but growing             | High                       | High                       | High                       |
+
+## Conclusion
+
+Rust is not a direct replacement for Rails, Django, or Spring Boot in all cases. Instead, it represents a different trade-off: Speed of development vs performance, safety, and control. In the context of your project, Rust shows strong potential for secure and performant web applications, but it still requires more effort compared to established frameworks.
