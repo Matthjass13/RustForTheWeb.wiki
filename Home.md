@@ -1,13 +1,5 @@
 Welcome to the RustForTheWeb wiki!
 
-# Maturity of Rust
-Is it too early to adopt it ?
-
-# Impact
-What is the impact of the technology on companies and users ? What are the breadths (size of segment / users), depth (transformation level) and speed of impact ?
-
-# Problem
-What is the problem addressed by Rust ? Is the technology feasible given the ressources, is it expensive ? What are the risks ?
-
-# Comparison analysis
-How does Rust compare to Ruby, Python + Django, and Spring Boot ?
+In this wiki, you will find some documentation about our project.
+* In the "Rust in theory" page, you will find analysis of Rust maturity, impact and problems to be solved with this technology.
+* In the other pages, you will find every information needed to run each of our proofs of concept.
