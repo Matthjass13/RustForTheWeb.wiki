@@ -2,6 +2,7 @@
 
 ## Preparations
 
+* Install Rust and Cargo : https://rust-lang.org/tools/install/
 * Clone this repository if not already done
 * Go to the Loco/locoapp folder and open terminal B (for backend)
 * Go to the Loco/locoapp/frontend folder and open terminal F (for frontend)
