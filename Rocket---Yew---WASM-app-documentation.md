@@ -14,6 +14,8 @@
 * Access the app with http://localhost:8001/
 * You can register a user with the role of admin or user and log with it. Depending on the role you may be allowed or not to do some of the actions below
 * You can fetch users list, add one, edit them and also delete
+* You can register a user with the "admin" or "user" role and log with it. Depending on the role, some actions may be restricted.
 # What does it demonstrate ?
 It's a basic CRUD app but entirely done with Rust.
 For the backend, the framework Rocket was used. For the frontend, the framework Yew + Web Assembly are used to directly execute rust code into the web browser, showing a full stack web app entirely with Rust. Some elements of security were added like HTTP headers to avoid any scripting in the navigator or using the web app in a IFrame and also CORS Policy to only authorize calls from the frontend endpoint.
+Authentication was added to the app as well as protected HTPP routes with Request guards. The passwords are hashed using Argon2 algorithm.
