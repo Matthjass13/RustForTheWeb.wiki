@@ -8,8 +8,8 @@
 3. All containers will automatically be constructed, apps will be available once containers indicate they're "_listening at localhost:xxxx"_
 4. The `axum_be` and `python_be` containers will only start once the `postgres` container is running
 
-# Container `axum_be` (localhost:3000)
-- The main container in this PoC. Serves a webapp on port 3000 that can perform CRUD operations on the `postgres` container's database.
+# Container `axum_be` (localhost:3001)
+- The main container in this PoC. Serves a webapp on port 3001 that can perform CRUD operations on the `postgres` container's database.
 - Is built with the Axum web framework for Rust, which itself is built on Tokio, an asynchronous runtime for Rust.
 - Can also run a performance comparison between itself and the `python_be` container. When triggered, both containers perform a bubble sort on an array of 100,000 random integers stored in the database.
 - Features some security features from Tokio such as Tower, which protect from XSS, add logging, and doesn't allow authenticated requests via HTTPS
