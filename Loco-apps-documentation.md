@@ -2,6 +2,8 @@
 
 ## Preparations
 
+Either do this :
+
 * Install Rust and Cargo : https://rust-lang.org/tools/install/
 * Clone this repository if not already done
 * Go to the Loco/locoapp folder and open terminal B (for backend)
@@ -19,6 +21,9 @@
 > * Make sure you have no article yet
 > * Open a new terminal in Loco/locoapp
 > * Run this command : cargo loco db seed
+
+Or just install docker desktop and launch the command "docker compose up --build" at the root of the project.
+The full application has been dockerised.
 
 ## Usage
 * Access the app with http://localhost:3000/
