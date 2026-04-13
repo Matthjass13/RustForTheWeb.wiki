@@ -45,6 +45,7 @@ Click on the analysis button to see how well a set of actions are performed on t
 
 # How to use the chat room / socket example
 
+Note : this application has not been dockerised.
 * Go to the Loco/locosocket folder and open terminal
 * Launch the command cargo loco start
 * Access the app with http://localhost:5150/
